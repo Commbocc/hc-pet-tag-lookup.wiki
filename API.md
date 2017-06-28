@@ -30,7 +30,7 @@ Body
       "tagTail":"123456",
       "tattoo":null,
       "ownerName":"John Doe",
-      "phone":"(555) 555-55555",
+      "phone":"(555) 555-5555",
       "petName":"Spot",
       "petType":"DOG",
       "breed":"Beagle",
